@@ -1,0 +1,18 @@
+2026-07-01 20:23:00,190 | WARNING  | auth.user_manager         | No users.json found -- seeding default accounts (admin/admin123, worker/worker123). CHANGE THESE PASSWORDS.
+2026-07-01 20:23:07,298 | INFO     | auth.user_manager         | User 'admin' authenticated (role=admin)
+2026-07-01 20:23:07,299 | INFO     | main                      | Launching dashboard for user 'admin' (role=admin).
+2026-07-01 20:23:07,303 | INFO     | gui.dashboard             | Camera and automation workers started.
+2026-07-01 20:23:07,342 | INFO     | kiosk.kiosk_lock          | Kiosk mode enabled (fullscreen + close interception armed).
+2026-07-01 20:23:07,481 | INFO     | vision.scanner            | Camera scanner started on index 0.
+2026-07-01 20:23:07,843 | INFO     | kiosk.kiosk_lock          | WindowsKeyBlocker skipped (not running on Windows).
+2026-07-01 20:23:55,303 | INFO     | auth.user_manager         | User 'admin' authenticated (role=admin)
+2026-07-01 20:23:55,305 | INFO     | main                      | Launching dashboard for user 'admin' (role=admin).
+2026-07-01 20:23:55,307 | INFO     | gui.dashboard             | Camera and automation workers started.
+2026-07-01 20:23:55,351 | INFO     | kiosk.kiosk_lock          | Kiosk mode enabled (fullscreen + close interception armed).
+2026-07-01 20:23:55,461 | INFO     | vision.scanner            | Camera scanner started on index 0.
+2026-07-01 20:24:18,862 | INFO     | auth.user_manager         | User 'admin' authenticated (role=admin)
+2026-07-01 20:24:18,863 | INFO     | main                      | Launching dashboard for user 'admin' (role=admin).
+2026-07-01 20:24:18,867 | INFO     | gui.dashboard             | Camera and automation workers started.
+2026-07-01 20:24:18,907 | INFO     | kiosk.kiosk_lock          | Kiosk mode enabled (fullscreen + close interception armed).
+2026-07-01 20:24:19,050 | INFO     | vision.scanner            | Camera scanner started on index 0.
+2026-07-01 20:24:19,408 | INFO     | kiosk.kiosk_lock          | WindowsKeyBlocker skipped (not running on Windows).

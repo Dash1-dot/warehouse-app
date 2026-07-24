@@ -1,0 +1,11 @@
+PyQt5==5.15.10
+opencv-python==4.9.0.80
+pyzbar==0.1.9
+selenium==4.20.0
+webdriver-manager==4.0.1
+numpy==1.26.4
+
+# Windows-only note:
+# pyzbar requires the Visual C++ Redistributable for the bundled zbar DLLs on Windows.
+# If you see "ImportError: Unable to find zbar shared library", install:
+#   https://aka.ms/vs/17/release/vc_redist.x64.exe

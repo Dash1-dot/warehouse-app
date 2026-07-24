@@ -1,0 +1,12 @@
+{
+  "admin": {
+    "role": "admin",
+    "salt": "d525300d7a4f568a0cd268958dbff394",
+    "hash": "7f6616a5e55dcfe11c06ddaa7ec51bcb88d7a2974b003229baf0faf1941881fe"
+  },
+  "worker": {
+    "role": "worker",
+    "salt": "b7f80a4c90e6aca3a446dd007a748feb",
+    "hash": "f021e94f921d52a9a46fb53cce3432eb7dc335544c59dbf6b43bfadd3d47fd04"
+  }
+}
